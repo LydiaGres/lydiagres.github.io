@@ -14,20 +14,19 @@
 <style>
 /* ============================================================
    Lýdia Grešáková — portfolio
-   One typeface, four sizes. Research on a register logic,
-   analog photography as a clean editorial grid with a lightbox.
+   One typeface, four sizes, three colours: cream, red, navy.
+   Research on a register logic, analog photography as a clean
+   editorial grid with a lightbox.
    ============================================================ */
 
 :root {
-  --paper: #EDEAE1;
-  --paper-alt: #E2DECF;
-  --ink: #17181A;
-  --ink-soft: #55564F;
-  --ink-faint: #8B8B80;
-  --accent: #D3622D;
-  --accent-tint: rgba(211, 98, 45, 0.09);
-  --accent-tint-strong: rgba(211, 98, 45, 0.2);
-  --rule: #C9C2AF;
+  --paper: #F6EEE3;
+  --paper-alt: #EDE2D2;
+  --ink: #00075A;
+  --accent: #EA392A;
+  --accent-tint: rgba(234, 57, 42, 0.09);
+  --accent-tint-strong: rgba(234, 57, 42, 0.2);
+  --rule: #00075A;
   --font: 'Space Grotesk', sans-serif;
   --fs-sm: 12px;
   --fs-base: 16px;
@@ -95,7 +94,7 @@ img { max-width: 100%; display: block; }
 .sidebar-top .role {
   font-size: var(--fs-sm);
   font-weight: 500;
-  color: var(--ink-soft);
+  color: var(--ink);
   margin: 0 0 36px;
   letter-spacing: 0.01em;
 }
@@ -107,7 +106,7 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
   letter-spacing: 0.06em;
   text-decoration: none;
-  color: var(--ink-soft);
+  color: var(--ink);
   padding: 7px 0;
   border-left: 2px solid transparent;
   padding-left: 12px;
@@ -116,7 +115,7 @@ img { max-width: 100%; display: block; }
 }
 
 .nav-link:hover, .nav-link:focus-visible {
-  color: var(--ink);
+  color: var(--accent);
   border-left-color: var(--accent);
 }
 
@@ -155,17 +154,17 @@ img { max-width: 100%; display: block; }
 .tags-hint {
   font-size: var(--fs-sm);
   font-weight: 400;
-  color: var(--ink-faint);
+  color: var(--ink);
   margin: 8px 0 0;
 }
 
 .sidebar-bottom {
   font-size: var(--fs-sm);
   font-weight: 400;
-  color: var(--ink-faint);
+  color: var(--ink);
 }
 
-.sidebar-bottom a { text-decoration: underline; text-decoration-color: var(--rule); display: block; margin-top: 4px; }
+.sidebar-bottom a { text-decoration: underline; text-decoration-color: var(--accent); display: block; margin-top: 4px; }
 .sidebar-bottom a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
 /* ---------- Main ---------- */
@@ -221,7 +220,7 @@ h2.section-title {
 .entry .year {
   font-size: var(--fs-sm);
   font-weight: 500;
-  color: var(--ink-faint);
+  color: var(--ink);
   padding-top: 3px;
 }
 
@@ -246,7 +245,7 @@ h2.section-title {
 .entry .credit {
   font-size: var(--fs-sm);
   font-weight: 400;
-  color: var(--ink-faint);
+  color: var(--ink);
   margin-top: 8px;
 }
 
@@ -254,7 +253,7 @@ h2.section-title {
   font-size: var(--fs-sm);
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: var(--rule);
+  text-decoration-color: var(--accent);
 }
 
 .entry img { margin: 14px 0 4px; border: 1px solid var(--rule); }
@@ -263,7 +262,7 @@ h2.section-title {
 .year-marker {
   font-size: var(--fs-sm);
   font-weight: 500;
-  color: var(--ink-faint);
+  color: var(--ink);
   letter-spacing: 0.05em;
   text-transform: uppercase;
   margin: 44px 0 4px;
@@ -304,7 +303,7 @@ h2.section-title {
   max-width: 640px;
   font-size: var(--fs-base);
   font-weight: 400;
-  color: var(--ink-soft);
+  color: var(--ink);
   margin: 0;
 }
 
@@ -342,7 +341,7 @@ h2.section-title {
 }
 
 .frame.empty {
-  border: 1px dashed var(--ink-faint);
+  border: 1px dashed var(--ink);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -353,7 +352,7 @@ h2.section-title {
 
 .frame.empty span {
   font-size: var(--fs-sm);
-  color: var(--ink-faint);
+  color: var(--ink);
   line-height: 1.5;
 }
 
@@ -362,7 +361,7 @@ h2.section-title {
 .lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(15, 15, 13, 0.94);
+  background: rgba(0, 7, 90, 0.94);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -391,7 +390,7 @@ h2.section-title {
   position: fixed;
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(237, 234, 225, 0.4);
+  border: 1px solid rgba(246, 238, 227, 0.5);
   background: transparent;
   color: var(--paper);
   font-family: var(--font);
@@ -443,7 +442,7 @@ h2.section-title {
 footer {
   font-size: var(--fs-sm);
   font-weight: 400;
-  color: var(--ink-faint);
+  color: var(--ink);
   padding: 40px 48px 64px;
   border-top: 1px solid var(--rule);
 }
@@ -478,7 +477,7 @@ footer {
   }
   .tag { flex: 0 0 auto; }
   .tags::-webkit-scrollbar { height: 3px; }
-  .tags::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 2px; }
+  .tags::-webkit-scrollbar-thumb { background: var(--ink); border-radius: 2px; }
   main { padding: 40px 24px 80px; }
   .entry { grid-template-columns: 1fr; gap: 8px; }
   .contact-strip { grid-template-columns: repeat(2, 1fr); gap: 12px; }
